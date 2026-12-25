@@ -1,0 +1,7 @@
+data/*.csv
+.RData
+.RDataTmp
+.Rhistory
+.Rproj.user/
+*.html
+.DS_Store
